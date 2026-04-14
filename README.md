@@ -48,7 +48,7 @@ Follow these steps to run the project locally.
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Vedantk1919/SyncSpace.git
+git clone https://github.com/Yash-Bagul07/SyncSpace.git
 cd SyncSpace
 ````
 
